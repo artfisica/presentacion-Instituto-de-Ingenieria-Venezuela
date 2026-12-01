@@ -40,7 +40,7 @@ La charla continúa como un programa de formación de cuatro sesiones de dos hor
 | 3 · Tus documentos | Markdown, PDF, GitHub Pages | Una página pública con tu gráfico y tu informe |
 | 4 · Tu copiloto | Ollama, revisión, criterio | Una mejora escrita con ayuda de IA, con prueba y revisión de otra persona |
 
-En cada sesión hay una dosis de seguridad de cinco minutos ligada a la herramienta del día: identidad y secretos, versiones de paquetes, publicar sin exponer datos y código generado por IA. El programa completo, los requisitos y la propuesta de constancia están en la [página de la escuela](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/escuela/); las fechas de la primera cohorte y el canal de inscripción los anuncia el Instituto de Ingeniería.
+Las sesiones se siguen en línea desde cualquier lugar, incluida la casa de cada participante; basta un navegador. En cada sesión hay una dosis de seguridad de cinco minutos ligada a la herramienta del día: identidad y secretos, versiones de paquetes, publicar sin exponer datos y código generado por IA. El programa completo, los requisitos y la propuesta de constancia están en la [página de la escuela](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/escuela/); las fechas de la primera cohorte y el canal de inscripción los anuncia el Instituto de Ingeniería.
 
 ## Qué vas a aprender
 

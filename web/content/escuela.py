@@ -43,7 +43,7 @@ ES = {
  'talk_link':'La charla','skip':'Saltar al contenido',
  'event':'Instituto de Ingeniería · Venezuela · Escuela en línea',
  'hero':'Cuatro sesiones,<br><em>un proyecto tuyo.</em>',
- 'chip':{'cohort':'Primera cohorte','dates_pending':'fechas por anunciar','mode':'en línea por las Salas Virtuales FORMATEC','registration_pending':'inscripción a través del Instituto de Ingeniería','registration':'Inscribirse','dates_label':'Sesiones'},
+ 'chip':{'cohort':'Primera cohorte','dates_pending':'fechas por anunciar','mode':'en línea, desde cualquier lugar, por las Salas Virtuales FORMATEC','registration_pending':'inscripción a través del Instituto de Ingeniería','registration':'Inscribirse','dates_label':'Sesiones'},
  'subtitle':'Git, GitHub, Codespaces, Python y los asistentes de inteligencia artificial, una herramienta por sesión, aplicada desde el primer día a tus propios datos, documentos e imágenes. Terminas con un repositorio que funciona, una página pública con tus resultados y el hábito de comprobar antes de publicar.',
  'cta':'Ver las cuatro sesiones','cta2':'Qué hacer antes de empezar',
  'role':'Físico con doctorado e ingeniero · Infraestructura · Educación abierta',
@@ -72,7 +72,7 @@ ES = {
  'formato_label':'Formato','formato_title':'Cómo se organiza.',
  'formato':[
   ('Duración','Cuatro sesiones de dos horas, una por semana, más una sesión de apoyo de cuarenta y cinco minutos la semana anterior para cuentas y primer cambio.'),
-  ('Modalidad','En línea, por las Salas Virtuales FORMATEC del Instituto de Ingeniería. Funciona igual para quien está en una sala física con proyector: el grupo decide y una persona escribe.'),
+  ('Modalidad','En línea, por las Salas Virtuales FORMATEC del Instituto de Ingeniería. Cada persona participa desde donde esté: la sede del Instituto, otra institución o su casa; basta un navegador. Funciona igual para un grupo reunido en una sala física con proyector: el grupo decide y una persona escribe.'),
   ('Cupo','Hasta veinticinco personas por cohorte, para que cada proyecto reciba revisión en la sesión.'),
   ('Dirigido a','Estudiantes de pregrado y posgrado, docentes, investigadores y personas que impulsan proyectos científicos, educativos o comunitarios. Sin requisitos de programación.'),
   ('Facilita','Arturo Sánchez Pineda, con apoyo del Instituto para la sala, la inscripción y la constancia.'),
@@ -141,7 +141,7 @@ ES = {
  ],
  'requisitos_title':'Qué necesitas',
  'requisitos':[
-  'Un navegador. Cualquier computador sirve; el trabajo pesado ocurre en las máquinas de GitHub.',
+  'Un navegador y un lugar desde donde seguir la sesión: el Instituto, otra institución o tu casa. Cualquier computador sirve; el trabajo pesado ocurre en las máquinas de GitHub.',
   'Una conexión intermitente basta: envías cambios pequeños y recibes resultados pequeños.',
   'Las cuentas personales de GitHub incluyen cada mes 120 horas-núcleo de Codespaces y 15 GB de almacenamiento: las cuatro sesiones y las tareas caben con holgura si borras los Codespaces que no uses.',
   'No hace falta saber programar. Hace falta tener una pregunta.',
@@ -166,6 +166,7 @@ ES = {
  'preguntas_label':'Preguntas frecuentes','preguntas_title':'Lo que suele preguntarse antes de inscribirse.',
  'preguntas':[
   ('¿Necesito saber programar?','Los scripts vienen hechos y se adaptan a tus columnas sin editar código. Lo que aprendes es a organizar, ejecutar, comprobar y compartir; programar más llega solo, con el copiloto, cuando lo necesites.'),
+  ('¿Tengo que ir al Instituto?','Puedes seguir las sesiones desde cualquier lugar, incluida tu casa. Se transmiten por las Salas Virtuales FORMATEC y el trabajo ocurre en tu navegador, así que participas igual desde la sede del Instituto, desde otra institución o desde donde tengas conexión. Si prefieres acompañar a un grupo reunido en una sala, también funciona: el grupo decide y una persona escribe.'),
   ('¿Y si mi internet se cae a mitad de sesión?','El ciclo está diseñado para eso: tus cambios ya están guardados en GitHub y las ejecuciones terminan sin ti. Cuando vuelvas, el resultado te espera.'),
   ('¿Cuesta algo?','Para quien participa, nada. GitHub, Codespaces y Actions tienen cuotas gratuitas suficientes para la escuela, y todo el material está bajo licencia abierta.'),
   ('¿Qué pasa con mis datos?','Tu repositorio puede ser privado hasta que decidas publicarlo. Para datos sensibles trabajamos con una muestra o con datos sintéticos; la sesión 3 cubre licencias y qué conviene abrir.'),
@@ -200,7 +201,7 @@ EN = {
  'talk_link':'The talk','skip':'Skip to content',
  'event':'Instituto de Ingeniería · Venezuela · Online school',
  'hero':'Four sessions,<br><em>one project of yours.</em>',
- 'chip':{'cohort':'First cohort','dates_pending':'dates to be announced','mode':'online through the FORMATEC virtual rooms','registration_pending':'registration through Instituto de Ingeniería','registration':'Register','dates_label':'Sessions'},
+ 'chip':{'cohort':'First cohort','dates_pending':'dates to be announced','mode':'online, from anywhere, through the FORMATEC virtual rooms','registration_pending':'registration through Instituto de Ingeniería','registration':'Register','dates_label':'Sessions'},
  'subtitle':'Git, GitHub, Codespaces, Python and AI assistants, one tool per session, applied from day one to your own data, documents and images. You finish with a working repository, a public page with your results and the habit of checking before publishing.',
  'cta':'See the four sessions','cta2':'What to do before you start',
  'role':'Physicist with a doctorate and engineer · Infrastructure · Open education',
@@ -229,7 +230,7 @@ EN = {
  'formato_label':'Format','formato_title':'How it is organised.',
  'formato':[
   ('Length','Four two-hour sessions, one per week, plus a forty-five-minute support session the week before for accounts and the first change.'),
-  ('Mode','Online, through the FORMATEC virtual rooms of Instituto de Ingeniería. It works the same for a physical room with a projector: the group decides and one person types.'),
+  ('Mode','Online, through the FORMATEC virtual rooms of Instituto de Ingeniería. Each person takes part from wherever they are: the Instituto, another institution or home; a browser is enough. It works the same for a group gathered in a physical room with a projector: the group decides and one person types.'),
   ('Group size','Up to twenty-five people per cohort, so every project gets reviewed in the session.'),
   ('For whom','Undergraduate and graduate students, educators, researchers and people driving scientific, educational or community projects. No programming prerequisites.'),
   ('Facilitated by','Arturo Sánchez Pineda, with the Instituto supporting the room, registration and the certificate.'),
@@ -298,7 +299,7 @@ EN = {
  ],
  'requisitos_title':'What you need',
  'requisitos':[
-  'A browser. Any computer will do; the heavy work happens on GitHub’s machines.',
+  'A browser and a place to follow the session from: the Instituto, another institution or home. Any computer will do; the heavy work happens on GitHub’s machines.',
   'An intermittent connection is enough: you send small changes and receive small results.',
   'Personal GitHub accounts include 120 core-hours of Codespaces and 15 GB of storage every month: the four sessions and the tasks fit comfortably if you delete the Codespaces you no longer use.',
   'You do not need to know how to program. What you need is a question.',
@@ -323,6 +324,7 @@ EN = {
  'preguntas_label':'Frequently asked questions','preguntas_title':'What people usually ask before registering.',
  'preguntas':[
   ('Do I need to know how to program?','The scripts come ready and adapt to your columns without editing code. What you learn is to organise, run, check and share; more programming comes on its own, with the copilot, when you need it.'),
+  ('Do I have to be at the Instituto?','You can follow the sessions from anywhere, home included. They are streamed through the FORMATEC virtual rooms and the work happens in your browser, so you take part the same way from the Instituto, from another institution or from wherever you have a connection. If you would rather join a group gathered in a room, that works too: the group decides and one person types.'),
   ('What if my internet drops in the middle of a session?','The cycle is designed for that: your changes are already saved on GitHub and the runs finish without you. When you come back, the result is waiting.'),
   ('Does it cost anything?','Nothing for participants. GitHub, Codespaces and Actions have free quotas that cover the school, and all the material is openly licensed.'),
   ('What happens with my data?','Your repository can stay private until you decide to publish it. For sensitive data we work with a sample or with synthetic data; session 3 covers licences and what is worth opening.'),
