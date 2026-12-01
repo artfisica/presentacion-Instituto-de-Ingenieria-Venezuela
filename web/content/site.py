@@ -56,6 +56,8 @@ EVENT = {
  'link':'https://fii.gob.ve/formatec/',   # página de conexión: Salas Virtuales FORMATEC (cinco salas)
  'room':None,        # p. ej. 'Sala 4: Comunica'; None mientras la organización no la indique
  'room_link':None,   # p. ej. 'https://join.aula.la/rooms/...'; None mientras no esté confirmado
+ 'held':True,        # la charla ya se dio: la portada muestra los materiales en lugar del calendario y la conexión
+ 'recording':None,   # URL de la grabación, si el Instituto la publica; None mientras no exista
  'uid':'charla-instituto-ingenieria-2026-10-21@artfisica.github.io',
  'stamp':'20261019T000000Z',   # DTSTAMP fijo para que el .ics no cambie entre builds idénticos
 }
@@ -66,6 +68,10 @@ ES = {
  'description':'Charla en línea de Arturo Sánchez Pineda para el Instituto de Ingeniería, Venezuela: {date}, {time}. Computación, automatización e inteligencia artificial para investigar y aprender.',
  'nav':['La charla','Proyectos','Recursos','Sobre Arturo'],
  'event':'Instituto de Ingeniería · Venezuela · Charla en línea',
+ 'held_label':'Charla realizada','materials':'Materiales y ejercicios','recording':'Ver la grabación',
+ 'school_nav':'Escuela','school_title':'La escuela: cuatro sesiones, un proyecto tuyo.',
+ 'school_text':'La charla continúa como un programa de formación: Git, GitHub, Codespaces, Python y asistentes de IA, aplicados desde el primer día a tu propio proyecto, con una dosis de seguridad en cada sesión.',
+ 'school_cta':'Ver el programa de la escuela',
  'link_note':'Enlace de conexión: por confirmar con la organización',
  'join':'Conectarse: Salas Virtuales FORMATEC',
  'room_note':'sala por confirmar',
@@ -178,6 +184,10 @@ EN = {
  'description':'An online talk by Arturo Sánchez Pineda for Instituto de Ingeniería, Venezuela: {date}, {time}. Computing, automation and artificial intelligence for research and education.',
  'nav':['The talk','Projects','Resources','About Arturo'],
  'event':'Instituto de Ingeniería · Venezuela · Online talk',
+ 'held_label':'Talk held','materials':'Materials and exercises','recording':'Watch the recording',
+ 'school_nav':'School','school_title':'The school: four sessions, one project of yours.',
+ 'school_text':'The talk continues as a training programme: Git, GitHub, Codespaces, Python and AI assistants, applied from day one to your own project, with a dose of security in every session.',
+ 'school_cta':'See the school programme',
  'link_note':'Meeting link: to be confirmed with the organisers',
  'join':'Join: FORMATEC virtual rooms',
  'room_note':'room to be confirmed',
@@ -287,12 +297,12 @@ EN = {
 
 ES.update({
  'takeaway_title':'Te llevas un repositorio que funciona.',
- 'takeaway_text':'Este mismo repositorio reúne tres ejercicios: analizar datos, crear un gráfico y generar un PDF automáticamente desde Markdown e imágenes. Puedes clonarlo, ejecutar los scripts y empezar tus propios prototipos. Si puedes y quieres, llega a la charla con tu cuenta de GitHub creada.',
+ 'takeaway_text':'Este mismo repositorio reúne tres ejercicios: analizar datos, crear un gráfico y generar un PDF automáticamente desde Markdown e imágenes. Puedes clonarlo, ejecutar los scripts y empezar tus propios prototipos. Con esa misma cuenta de GitHub empieza la escuela.',
  'takeaway_cta':'Abrir el repositorio y los ejercicios',
 })
 EN.update({
  'takeaway_title':'Take home a working repository.',
- 'takeaway_text':'This same repository contains three exercises: analyse data, create a chart and automatically generate a PDF from Markdown and images. Clone it, run the scripts and begin prototyping your own projects. If you can and would like to, create your GitHub account before the talk.',
+ 'takeaway_text':'This same repository contains three exercises: analyse data, create a chart and automatically generate a PDF from Markdown and images. Clone it, run the scripts and begin prototyping your own projects. That same GitHub account is where the school begins.',
  'takeaway_cta':'Open the repository and exercises',
 })
 
@@ -302,13 +312,13 @@ ES['intro'] = [
  'Investigar y enseñar suele exigir mucho más que analizar datos: hay que preparar un entorno, escribir scripts, ordenar archivos, registrar decisiones y mantener actualizados gráficos, informes y materiales. Esta charla muestra cómo conectar esas tareas en un proceso sencillo que permita dedicar más tiempo a las preguntas y a la interpretación de los resultados.',
  'Los participantes aprenderán para qué sirven Git y GitHub al conservar versiones de código, datos y documentos; cómo usar scripts de Python para repetir un análisis; y cómo automatizar tareas con GitHub Actions. Un cambio en los datos puede producir un nuevo gráfico; un cambio en un texto Markdown o en una imagen puede generar un nuevo PDF. Cada resultado queda asociado a la versión de los archivos que lo produjo.',
  'El repositorio de esta misma presentación será también el material práctico que cada participante podrá clonar o copiar en su cuenta. Contiene carpetas sencillas para datos, ejemplos, imágenes y ejercicios, junto con tres actividades guiadas: <strong>analizar un CSV, crear un gráfico y generar un PDF desde Markdown e imágenes</strong>. Se puede empezar cambiando un valor, un título o una fotografía, y adaptar después el ejemplo a una tesis, una clase o un proyecto comunitario.',
- 'Se discutirá también cómo utilizar cuadernos de análisis, notas y modelos de lenguaje para comprender código, preparar scripts y documentar el trabajo, comprobando sus resultados. El objetivo es aprender a aprovechar recursos disponibles con criterio, reconocer qué tareas se repiten entre proyectos y convertir una solución particular en un punto de partida que otras personas puedan reutilizar. Si puedes y quieres, llega a la charla con tu cuenta de GitHub creada.'
+ 'Se discutirá también cómo utilizar cuadernos de análisis, notas y modelos de lenguaje para comprender código, preparar scripts y documentar el trabajo, comprobando sus resultados. El objetivo es aprender a aprovechar recursos disponibles con criterio, reconocer qué tareas se repiten entre proyectos y convertir una solución particular en un punto de partida que otras personas puedan reutilizar. La escuela continúa este recorrido en cuatro sesiones.'
 ]
 EN['intro'] = [
  'Research and teaching involve much more than data analysis: setting up an environment, writing scripts, organising files, recording decisions and keeping charts, reports and learning materials up to date. This talk connects those tasks in a simple process so that more time can go into asking questions and interpreting results.',
  'Participants will explore how Git and GitHub preserve versions of code, data and documents, how Python scripts make an analysis repeatable, and how GitHub Actions automates routine work. Changing the data can produce a new chart; changing Markdown text or an image can generate a new PDF. Each result is associated with the version of the files that produced it.',
  'This presentation repository is also the practical material participants can clone or fork into their own account. Simple folders for data, examples, images and exercises support three guided activities: <strong>analyse a CSV, create a chart and generate a PDF from Markdown and images</strong>. Begin by changing a value, title or photograph, then adapt the example to a thesis, class or community project.',
- 'The talk also considers notebooks, research notes and language models as tools for understanding code, preparing scripts and documenting work while checking the results. The aim is to use available resources thoughtfully, recognise recurring tasks across projects and turn a particular solution into a starting point others can reuse. If you can and would like to, create your GitHub account before the talk.'
+ 'The talk also considers notebooks, research notes and language models as tools for understanding code, preparing scripts and documenting work while checking the results. The aim is to use available resources thoughtfully, recognise recurring tasks across projects and turn a particular solution into a starting point others can reuse. The school continues this path in four sessions.'
 ]
 
 ES['credits'] += ' Código original: MIT. Texto y materiales originales de Arturo: CC BY 4.0; se conservan las excepciones de terceros. <a href="https://github.com/artfisica/presentacion-Instituto-de-Ingenieria-Venezuela/blob/main/LICENSE">Licencias</a> · <a href="https://github.com/artfisica/presentacion-Instituto-de-Ingenieria-Venezuela/blob/main/CITATION.cff">Cómo citar</a>.'

@@ -89,6 +89,23 @@ Galería, Discussions y mantenimiento periódico quedan para después de la char
   regenera ambos desde `site.py` antes de publicar. Queda documentado en README.
 - README y `telegram-es.md` incluyen la fecha, la hora y el enlace al calendario.
 
+## Escuela: aplicada
+
+- Programa de formación en `web/content/escuela.py` (ES y EN) con `COURSE` para lo
+  que depende del Instituto. `build.py` genera `web/escuela/index.html` y
+  `web/escuela/en.html` con el mismo diseño de la charla; `pages.yml` los publica
+  en `/escuela/`; `validate.py` y `tests/test_web.py` los comprueban.
+- Portada de la charla en modo posterior (`EVENT['held']`), enlace «Escuela» en la
+  navegación y bloque de continuación bajo el recordatorio del repositorio.
+- Hilo de seguridad en pequeñas dosis: identidad y secretos (1), versiones de
+  paquetes (2), publicar sin exponer (3), código generado por IA (4), con el propio
+  repositorio como ejemplo (versiones fijadas, permisos mínimos, acciones ancladas).
+- `.devcontainer/devcontainer.json` para Codespaces (Python 3.12 e instalación de
+  `requirements.txt`); la función de Ollama queda anotada para activarla antes de la
+  sesión 4, después de probarla en una cuenta personal.
+- Pendiente del Instituto: fechas de la cohorte, sesión de apoyo, canal de
+  inscripción y grabación de la charla. Se escriben en `COURSE` y `EVENT['recording']`.
+
 ## Documentos de entrega ya cumplidos
 
 `PUBLICAR.md`, `ACTUALIZAR.md` y `PARCHE-FUENTES.md` describen migraciones

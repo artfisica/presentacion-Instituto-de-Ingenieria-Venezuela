@@ -2,11 +2,11 @@
 
 Instituto de Ingeniería · Venezuela · Charla en línea
 
-Miércoles 21 de octubre de 2026 · 9:00 a. m. hora de Venezuela (UTC−4) · 13:00 UTC · Conectarse: Salas Virtuales FORMATEC (https://fii.gob.ve/formatec/) · sala por confirmar
+Miércoles 21 de octubre de 2026 · 9:00 a. m. hora de Venezuela (UTC−4) · 13:00 UTC · Charla realizada
 
 **Te llevas un repositorio que funciona.**
 
-Este mismo repositorio reúne tres ejercicios: analizar datos, crear un gráfico y generar un PDF automáticamente desde Markdown e imágenes. Puedes clonarlo, ejecutar los scripts y empezar tus propios prototipos. Si puedes y quieres, llega a la charla con tu cuenta de GitHub creada.
+Este mismo repositorio reúne tres ejercicios: analizar datos, crear un gráfico y generar un PDF automáticamente desde Markdown e imágenes. Puedes clonarlo, ejecutar los scripts y empezar tus propios prototipos. Con esa misma cuenta de GitHub empieza la escuela.
 
 Investigar y enseñar suele exigir mucho más que analizar datos: hay que preparar un entorno, escribir scripts, ordenar archivos, registrar decisiones y mantener actualizados gráficos, informes y materiales. Esta charla muestra cómo conectar esas tareas en un proceso sencillo que permita dedicar más tiempo a las preguntas y a la interpretación de los resultados.
 
@@ -14,7 +14,7 @@ Los participantes aprenderán para qué sirven Git y GitHub al conservar version
 
 El repositorio de esta misma presentación será también el material práctico que cada participante podrá clonar o copiar en su cuenta. Contiene carpetas sencillas para datos, ejemplos, imágenes y ejercicios, junto con tres actividades guiadas: **analizar un CSV, crear un gráfico y generar un PDF desde Markdown e imágenes**. Se puede empezar cambiando un valor, un título o una fotografía, y adaptar después el ejemplo a una tesis, una clase o un proyecto comunitario.
 
-Se discutirá también cómo utilizar cuadernos de análisis, notas y modelos de lenguaje para comprender código, preparar scripts y documentar el trabajo, comprobando sus resultados. El objetivo es aprender a aprovechar recursos disponibles con criterio, reconocer qué tareas se repiten entre proyectos y convertir una solución particular en un punto de partida que otras personas puedan reutilizar. Si puedes y quieres, llega a la charla con tu cuenta de GitHub creada.
+Se discutirá también cómo utilizar cuadernos de análisis, notas y modelos de lenguaje para comprender código, preparar scripts y documentar el trabajo, comprobando sus resultados. El objetivo es aprender a aprovechar recursos disponibles con criterio, reconocer qué tareas se repiten entre proyectos y convertir una solución particular en un punto de partida que otras personas puedan reutilizar. La escuela continúa este recorrido en cuatro sesiones.
 
 ## ATLAS Open Data
 

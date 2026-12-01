@@ -2,11 +2,11 @@
 
 Instituto de Ingeniería · Venezuela · Online talk
 
-Wednesday 21 October 2026 · 9:00 a.m. Venezuela time (UTC−4) · 13:00 UTC · Join: FORMATEC virtual rooms (https://fii.gob.ve/formatec/) · room to be confirmed
+Wednesday 21 October 2026 · 9:00 a.m. Venezuela time (UTC−4) · 13:00 UTC · Talk held
 
 **Take home a working repository.**
 
-This same repository contains three exercises: analyse data, create a chart and automatically generate a PDF from Markdown and images. Clone it, run the scripts and begin prototyping your own projects. If you can and would like to, create your GitHub account before the talk.
+This same repository contains three exercises: analyse data, create a chart and automatically generate a PDF from Markdown and images. Clone it, run the scripts and begin prototyping your own projects. That same GitHub account is where the school begins.
 
 Research and teaching involve much more than data analysis: setting up an environment, writing scripts, organising files, recording decisions and keeping charts, reports and learning materials up to date. This talk connects those tasks in a simple process so that more time can go into asking questions and interpreting results.
 
@@ -14,7 +14,7 @@ Participants will explore how Git and GitHub preserve versions of code, data and
 
 This presentation repository is also the practical material participants can clone or fork into their own account. Simple folders for data, examples, images and exercises support three guided activities: **analyse a CSV, create a chart and generate a PDF from Markdown and images**. Begin by changing a value, title or photograph, then adapt the example to a thesis, class or community project.
 
-The talk also considers notebooks, research notes and language models as tools for understanding code, preparing scripts and documenting work while checking the results. The aim is to use available resources thoughtfully, recognise recurring tasks across projects and turn a particular solution into a starting point others can reuse. If you can and would like to, create your GitHub account before the talk.
+The talk also considers notebooks, research notes and language models as tools for understanding code, preparing scripts and documenting work while checking the results. The aim is to use available resources thoughtfully, recognise recurring tasks across projects and turn a particular solution into a starting point others can reuse. The school continues this path in four sessions.
 
 ## ATLAS Open Data
 

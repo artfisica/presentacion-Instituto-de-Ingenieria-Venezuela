@@ -20,10 +20,26 @@ En Windows, activa el entorno con `.venv/Scripts/Activate.ps1`.
 Edita `web/content/site.py` y ejecuta `python web/build.py`. No edites los HTML
 ni las versiones extensas generadas. `EVENT` determina las fechas y horas
 visibles y los calendarios de ambas ediciones. `EVENT['link']` es FORMATEC;
-`room` y `room_link` permanecen vacíos hasta que la organización confirme la sala.
+`room` y `room_link` quedaron vacíos. `EVENT['held']` mantiene la portada en
+modo posterior a la charla (materiales en lugar de calendario y conexión) y
+`EVENT['recording']` enlaza la grabación cuando el Instituto la publique.
 
 Revisa `web/index.html` y `web/en.html` en el navegador. La validación automática
 comprueba archivos locales; no comprueba que los enlaces externos respondan.
+
+## Cambiar la escuela
+
+El programa está en `web/content/escuela.py`. `COURSE` reúne lo que depende del
+Instituto: `dates` (lista de fechas ISO, una por sesión), `session_zero`,
+`registration` (URL o canal de inscripción) y, en `site.py`, `EVENT['recording']`
+para la grabación de la charla. Mientras un campo sea `None`, la página muestra
+«por anunciar» en el lugar correspondiente. `ES` y `EN` contienen el texto de las
+sesiones, la tabla de seguridad, los requisitos, la constancia y las preguntas.
+
+`python3 web/build.py` genera `web/escuela/index.html` y `web/escuela/en.html`;
+`python3 web/validate.py` comprueba sus secciones, sus cuatro fichas de sesión y
+sus enlaces locales, y `tests/test_web.py` cubre las fechas y la inscripción.
+El registro de proyectos (`proyectos`) crece añadiendo filas en el mismo archivo.
 
 ## Cambiar los ejemplos
 

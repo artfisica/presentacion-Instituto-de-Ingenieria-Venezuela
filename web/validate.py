@@ -31,28 +31,38 @@ class Page(HTMLParser):
             if a.get(key):
                 self.refs.append(a[key])
 
+TALK_PAGES = ('index.html', 'en.html')
+SCHOOL_PAGES = ('escuela/index.html', 'escuela/en.html')
+SCHOOL_SECTIONS = ('mapa', 'formato', 'sesiones', 'seguridad', 'antes', 'evaluacion', 'proyectos', 'preguntas', 'facilitar', 'charla')
+
 def main():
-    pages = {name: Page(ROOT/name) for name in ('index.html', 'en.html')}
+    pages = {name: Page(ROOT/name) for name in TALK_PAGES + SCHOOL_PAGES}
+    by_path = {page.path.resolve(): page for page in pages.values()}
     count = 0
     project_count = 0
     for name, page in pages.items():
-        assert page.lang == ('es' if name == 'index.html' else 'en')
+        assert page.lang == ('en' if name.endswith('en.html') else 'es'), f'{name}: wrong language'
         assert len(page.headings) == 1, f'{name}: expected one primary heading'
         assert len(page.ids) == len(set(page.ids)), f'{name}: duplicate IDs'
-        assert page.ids.index('charla') < page.ids.index('arturo')
-        page_project_count = sum(x.startswith('project-') for x in page.ids)
-        assert page_project_count == 10
-        project_count += page_project_count
+        if name in TALK_PAGES:
+            assert page.ids.index('charla') < page.ids.index('arturo')
+            page_project_count = sum(x.startswith('project-') for x in page.ids)
+            assert page_project_count == 10
+            project_count += page_project_count
+        else:
+            for section in SCHOOL_SECTIONS:
+                assert section in page.ids, f'{name}: missing section {section}'
+            assert sum(x.startswith('sesion-') for x in page.ids) == 4, f'{name}: expected four session cards'
         for ref in page.refs:
             u = urlsplit(ref)
             if u.scheme or u.netloc:
                 assert u.scheme in ('https', 'mailto'), f'Unexpected URL: {ref}'
                 continue
-            dest = (page.path.parent/unquote(u.path)).resolve() if u.path else page.path
+            dest = (page.path.parent/unquote(u.path)).resolve() if u.path else page.path.resolve()
             assert dest.is_relative_to(ROOT), f'Outside project: {ref}'
             assert dest.is_file(), f'{name}: missing {ref}'
             if u.fragment and dest.suffix == '.html':
-                target = pages.get(dest.name) or Page(dest)
+                target = by_path.get(dest) or Page(dest)
                 assert unquote(u.fragment) in target.ids, f'{name}: missing anchor {ref}'
             count += 1
     css = ROOT/'assets/style.css'
@@ -70,7 +80,7 @@ def main():
     asset_bytes = sum(p.stat().st_size for p in (ROOT/'assets').rglob('*') if p.is_file())
     assert asset_bytes <= 600_000, f'Web assets exceed 600 kB: {asset_bytes:,} bytes'
     print(f'Web asset budget: {asset_bytes:,} / 600,000 bytes (PDF TTF fonts are not served).')
-    print(f'OK: two languages, {project_count} project cards, {count} local references, image descriptions, font files and {len(calendars)} calendar files.')
+    print(f'OK: two languages, {project_count} project cards, {count} local references, image descriptions, font files, {len(calendars)} calendar files and the school pages.')
     print('External URLs are editorial references; this check does not request them.')
 
 if __name__ == '__main__':

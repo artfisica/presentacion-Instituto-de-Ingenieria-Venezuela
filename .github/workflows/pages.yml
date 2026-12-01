@@ -30,8 +30,9 @@ jobs:
         run: python3 web/validate.py
       - name: Prepare only public website files
         run: |
-          mkdir -p _site
+          mkdir -p _site/escuela
           cp web/index.html web/en.html web/.nojekyll _site/
+          cp web/escuela/index.html web/escuela/en.html _site/escuela/
           cp -R web/assets _site/
       - name: Configure Pages
         uses: actions/configure-pages@v5

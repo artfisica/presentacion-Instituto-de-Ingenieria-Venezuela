@@ -21,11 +21,26 @@ El repositorio incluye los tres ejercicios. Para ejecutarlos localmente empieza 
 
 Charla en línea de Arturo Sánchez Pineda para el Instituto de Ingeniería, Venezuela.
 
-**Miércoles 21 de octubre de 2026, 9:00 a. m. hora de Venezuela (UTC−4; 13:00 UTC).** [Añadir al calendario](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/assets/charla.ics). Conexión por las [Salas Virtuales FORMATEC](https://fii.gob.ve/formatec/) del Instituto de Ingeniería; la sala concreta se indicará en la [página de la charla](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/) en cuanto la confirme la organización.
+La charla se dio el miércoles 21 de octubre de 2026 por las [Salas Virtuales FORMATEC](https://fii.gob.ve/formatec/) del Instituto de Ingeniería. Los materiales siguen aquí y el recorrido continúa como escuela: [Programa de la escuela](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/escuela/) · [School programme (English)](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/escuela/en.html).
 
 **Este mismo repositorio es tu punto de partida.** Puedes clonarlo, ejecutar los ejemplos y adaptarlos a tu tesis, clase o proyecto. Si puedes y quieres, llega a la charla con tu cuenta de GitHub creada.
 
 [Presentación en español](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/) · [English](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/en.html) · [Guía de ejercicios](ejercicios/README.md)
+
+## La escuela: cuatro sesiones, un proyecto tuyo
+
+[![Abrir en GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/artfisica/presentacion-Instituto-de-Ingenieria-Venezuela?quickstart=1)
+
+La charla continúa como un programa de formación de cuatro sesiones de dos horas, una por semana, más una sesión de apoyo previa. Cada sesión enseña una herramienta y la aplica al proyecto que cada participante trae desde el primer día:
+
+| Sesión | Herramienta | Te llevas |
+| --- | --- | --- |
+| 1 · El ciclo | Git, GitHub, Codespaces | La carpeta `mi-proyecto` con un archivo real y tu pregunta |
+| 2 · Tus datos | Python, CSV, pruebas | El primer gráfico con tus datos, producido por Actions |
+| 3 · Tus documentos | Markdown, PDF, GitHub Pages | Una página pública con tu gráfico y tu informe |
+| 4 · Tu copiloto | Ollama, revisión, criterio | Una mejora escrita con ayuda de IA, con prueba y revisión de otra persona |
+
+En cada sesión hay una dosis de seguridad de cinco minutos ligada a la herramienta del día: identidad y secretos, versiones de paquetes, publicar sin exponer datos y código generado por IA. El programa completo, los requisitos y la propuesta de constancia están en la [página de la escuela](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/escuela/); las fechas de la primera cohorte y el canal de inscripción los anuncia el Instituto de Ingeniería.
 
 ## Qué vas a aprender
 
@@ -103,13 +118,15 @@ Las guías de entregas anteriores se conservan como documentación histórica.
 Las fuentes PDF incluidas ocupan 536 kB; su repertorio y procedencia están en
 [fuentes/README.md](fuentes/README.md). El anuncio ampliado está en `telegram-es.md`.
 
+La escuela vive en `web/content/escuela.py`: `COURSE` guarda lo que depende del Instituto (`dates`, `session_zero`, `registration`) y la página muestra «por anunciar» mientras cada campo sea `None`; `ES` y `EN` contienen el programa. `python3 web/build.py` genera `web/escuela/index.html` y `web/escuela/en.html`, y `pages.yml` los publica en `/escuela/`. La charla ya se dio: `EVENT['held']` mantiene la portada en modo posterior y `EVENT['recording']` enlaza la grabación cuando exista.
+
 La fecha y la hora de la charla están en `EVENT`, en `web/content/site.py`; de ahí salen la cápsula de la portada, el pie de página, las versiones extensas y los archivos `web/assets/charla.ics` y `web/assets/talk.ics`. La conexión (`EVENT['link']`) es la página de Salas Virtuales FORMATEC; cuando la organización indique la sala, escribe su nombre en `EVENT['room']` y su enlace directo en `EVENT['room_link']`, ejecuta `python3 web/build.py` y sube el cambio. No edites `web/index.html` ni `web/en.html` a mano: `pages.yml` los regenera desde `site.py` en cada publicación.
 
 Las versiones extensas están en `web/content/long-version-es.md` y `web/content/long-version-en.md`. Créditos y referencias en [SOURCES.md](SOURCES.md). Para editar la web, cambia `web/content/site.py` y ejecuta `python3 web/build.py`.
 
 ## English quick start
 
-The talk takes place on Wednesday 21 October 2026 at 9:00 a.m. Venezuela time (UTC−4; 13:00 UTC): [add it to your calendar](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/assets/talk.ics). Connection through the Instituto de Ingeniería's [FORMATEC virtual rooms](https://fii.gob.ve/formatec/); the room will be posted on the talk page once the organisers confirm it.
+The talk took place on Wednesday 21 October 2026 through the Instituto de Ingeniería's [FORMATEC virtual rooms](https://fii.gob.ve/formatec/). The materials stay here and the path continues as a four-session school: [School programme](https://artfisica.github.io/presentacion-Instituto-de-Ingenieria-Venezuela/escuela/en.html).
 
 This same repository contains the presentation and three practical exercises: analyse a CSV, create a PNG chart and build a PDF from Markdown and local images. Clone for local use, or fork to edit and run Actions in your own account. Start with `python3 scripts/analizar.py`; install `requirements.txt` in a virtual environment for the chart and PDF. Instructions in [ejercicios/README.md](ejercicios/README.md) include an English summary. Changing the Markdown **or an image** triggers a new PDF build. Download outputs from the completed workflow's **Artifacts** section. The teaching workflows never push commits or publish a website.
 

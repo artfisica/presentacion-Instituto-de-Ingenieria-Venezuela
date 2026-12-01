@@ -1,0 +1,14 @@
+{
+  // Espacio de trabajo de la escuela: Python 3.12 con las dependencias de los ejercicios.
+  // Abrir: https://codespaces.new/artfisica/presentacion-Instituto-de-Ingenieria-Venezuela?quickstart=1
+  "name": "De los datos abiertos al conocimiento compartido",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+  // Sesión 4: añadir la función de Ollama tras probarla en una cuenta personal (máquina de 2 núcleos, modelo de 2 a 4B):
+  // "features": { "ghcr.io/prulloac/devcontainer-features/ollama:1": {} }
+}

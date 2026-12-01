@@ -34,3 +34,37 @@ class EventTest(unittest.TestCase):
             with patch.dict(build.EVENT, {'start': f'2026-10-21T{hour:02d}:05:00-04:00'}):
                 self.assertIn(es, build.event_chip(build.ES))
                 self.assertIn(en, build.event_chip(build.EN))
+
+
+class SchoolTest(unittest.TestCase):
+    def test_school_pages_render_in_both_languages_with_pending_fields(self):
+        for content, pending, title in ((build.SCHOOL.ES, 'fechas por anunciar', 'Sesión 1'),
+                                        (build.SCHOOL.EN, 'dates to be announced', 'Session 1')):
+            with self.subTest(lang=content['lang']):
+                page = build.render_school(content)
+                self.assertIn(pending, page)
+                self.assertIn(title, page)
+                self.assertEqual(page.count('class="project session"'), 4)
+                self.assertIn('id="seguridad"', page)
+                self.assertIn('../assets/style.css', page)
+
+    def test_school_dates_and_registration_replace_the_pending_texts(self):
+        dates = ['2027-02-03', '2027-02-10', '2027-02-17', '2027-02-24']
+        with patch.dict(build.COURSE, {'dates': dates, 'registration': 'https://example.org/inscripcion'}):
+            es = build.render_school(build.SCHOOL.ES)
+            en = build.render_school(build.SCHOOL.EN)
+            self.assertIn('miércoles 3 de febrero de 2027', es)
+            self.assertIn('Wednesday 3 February 2027', en)
+            self.assertIn('https://example.org/inscripcion', es)
+            self.assertNotIn('fechas por anunciar', es)
+            self.assertNotIn('dates to be announced', en)
+
+    def test_talk_page_in_past_mode_shows_materials_instead_of_connection(self):
+        with patch.dict(build.EVENT, {'held': True, 'recording': 'https://example.org/grabacion'}):
+            page = build.render(build.ES)
+            self.assertIn('Charla realizada', page)
+            self.assertIn('https://example.org/grabacion', page)
+            self.assertNotIn('charla.ics', page.split('<main')[1])
+        with patch.dict(build.EVENT, {'held': False}):
+            page = build.render(build.ES)
+            self.assertIn('charla.ics', page)
